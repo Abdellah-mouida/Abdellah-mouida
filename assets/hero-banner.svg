@@ -16,6 +16,7 @@
 <g>
   <rect x="326" y="49" width="548" height="230" rx="18" fill="#111E30" stroke="#58789E" stroke-width="2"/>
   <rect x="341" y="64" width="518" height="199" rx="11" fill="url(#screen)"/>
+  <rect x="341" y="98" width="518" height="2" fill="#68A9FF" opacity=".12"><animate attributeName="y" values="98;252;98" dur="7s" repeatCount="indefinite"/></rect>
   <path d="M341 94H859" stroke="#2D496A"/>
   <rect x="359" y="76" width="8" height="8" rx="4" fill="#FF7885"/><rect x="374" y="76" width="8" height="8" rx="4" fill="#F5C46D"/><rect x="389" y="76" width="8" height="8" rx="4" fill="#63D7A9"/>
   <text x="600" y="84" fill="#9AB5D5" text-anchor="middle" font-family="monospace" font-size="10">abdellah@workspace: ~/projects</text>
