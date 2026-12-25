@@ -97,7 +97,7 @@ A few projects that represent the kind of problems I like solving.
     </td>
     <td width="50%" valign="top">
       <sub>06 / LINUX · DESKTOP CUSTOMIZATION</sub>
-      <h3>🐉 Kali Fastfetch</h3>
+      <h3>🐉 Kalifastfetch</h3>
       A Kali Linux Fastfetch setup with custom ASCII artwork, an AMOLED-friendly palette, hardware details, and an optional animated logo.
       <p><code>Shell</code> <code>Fastfetch</code> <code>Linux</code></p>
       <a href="https://github.com/Abdellah-mouida/Kali-fastfetch">Project repository ↗</a>
@@ -125,7 +125,7 @@ I also work in forks of established projects. These links point to my own workin
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Abdellah-mouida/connectbot">ConnectBot</a></strong><br/>
-      Android SSH client fork · Kotlin / Java
+      Android SSH client fork · terminal usability
     </td>
   </tr>
   <tr>
