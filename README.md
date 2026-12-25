@@ -155,7 +155,7 @@ Live GitHub snapshots, generated and hosted right here.
 </p>
 
 <p align="center">
-  <img src="./assets/top-languages.svg" width="100%" alt="Top programming languages across public non-fork repositories"/>
+  <img src="./assets/top-languages.svg" width="100%" alt="Languages used across current projects: TypeScript, Rust, JavaScript, Python, Java, and Kotlin"/>
 </p>
 
 <p align="center">
