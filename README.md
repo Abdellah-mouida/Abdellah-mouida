@@ -65,14 +65,6 @@ I'm **Abdellah Mouida**, a developer focused on building useful, carefully engin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌌 ZEROOX · 3D Portfolio</h3>
-      A cinematic, interactive portfolio built around custom shaders, a glass-inspired visual system, and motion-led storytelling.
-      <br/><br/>
-      React · TypeScript · three.js · GLSL · GSAP
-      <br/><br/>
-      <a href="https://github.com/Abdellah-mouida/zx">View repository</a>
-    </td>
-    <td width="50%" valign="top">
       <h3>✉️ ValidMail · Email Validation</h3>
       A high-performance Rust CLI for staged email validation, async DNS/MX checks, cautious SMTP probing, and bulk processing.
       <br/><br/>
