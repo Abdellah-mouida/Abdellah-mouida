@@ -115,10 +115,11 @@ I'm **Abdellah Mouida**, a developer focused on building useful, carefully engin
 
 | Area | Technologies |
 |:--|:--|
-| **Web** | React, Next.js, TypeScript, Tailwind CSS, Node.js |
-| **Backend & quality** | Prisma, PostgreSQL, Playwright, Git, Vercel |
+| **Languages** | TypeScript, JavaScript, Rust, Python, Java, Kotlin |
+| **Web & backend** | React, Next.js, Node.js, Tailwind CSS, Prisma, PostgreSQL |
+| **Android & systems** | Android, Gradle, Linux, Zsh, Git |
 | **3D & motion** | three.js, React Three Fiber, GSAP, GLSL |
-| **Environment** | Ubuntu, Linux, Zsh, Python, Java, OpenCode, LiteLLM |
+| **Developer tooling** | Ratatui, Tokio, SQLite, Playwright, OpenCode, LiteLLM |
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt=""/>
