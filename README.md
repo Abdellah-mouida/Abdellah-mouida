@@ -5,11 +5,11 @@
 <img src="./assets/hero-banner.svg" width="100%" alt="Animated illustration of a developer desk, laptop terminal, and coffee"/>
 
 <p>
-  <strong>Full-stack developer · UI tinkerer · Linux enthusiast</strong>
+  <strong>Full-stack developer · Rust builder · Android & Linux tinkerer</strong>
 </p>
 
 <p>
-  I build useful things, obsess over the details, and occasionally argue with CSS.
+  I build software across the stack — from community platforms and terminal tools to Android apps and motion-rich 3D experiences.
 </p>
 
 <a href="https://github.com/Abdellah-mouida?tab=followers">
@@ -30,9 +30,9 @@
 
 ## `about.md`
 
-I'm **Abdellah Mouida**, a developer who enjoys building thoughtful digital products — from full-stack web apps and Android experiments to Python tools and motion-rich interfaces. I care about clean engineering, useful details, and experiences that feel good to use.
+I'm **Abdellah Mouida**, a developer focused on building useful, carefully engineered software. My work spans full-stack products, Rust command-line and terminal applications, Android projects, and interactive 3D experiences. I care about reliable systems, thoughtful interfaces, and the details that make software feel complete.
 
-**Into:** polished UI/UX · full-stack engineering · open source · Linux · 3D and motion.
+**Into:** full-stack engineering · Rust · Android · terminal interfaces · Linux · open source · 3D and motion.
 
 <p align="center">
   <img src="./assets/dev-jokes.svg" width="100%" alt="Three developer jokes: works on my machine, eat sleep debug repeat, and CSS z-index incident"/>
@@ -48,37 +48,55 @@ I'm **Abdellah Mouida**, a developer who enjoys building thoughtful digital prod
   <tr>
     <td width="50%" valign="top">
       <h3>🔷 Ihyaa · Community Platform</h3>
-      A bilingual platform for the <a href="https://github.com/Ihyaa-Program">Ihyaa Program</a> community.
+      A bilingual digital hub for the <a href="https://github.com/Ihyaa-Program">Ihyaa Program</a>, with event discovery, member accounts, bookings, and administration.
       <br/><br/>
-      Arabic / English · RTL / LTR · events · member and admin tools
+      Next.js · TypeScript · PostgreSQL · Prisma · Arabic / English
       <br/><br/>
-      <a href="https://github.com/Abdellah-mouida/Ihya-iacsas">View repository</a> · <a href="https://ihyaa.is-cool.dev">Visit platform</a>
+      <a href="https://github.com/Abdellah-mouida/Ihya-iacsas">Repository</a> · <a href="https://ihyaa.is-cool.dev">Live platform</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🌌 Personal Portfolio</h3>
-      A visual portfolio exploring 3D scenes, expressive interaction, and motion.
+      <h3>🦀 Chaty · Terminal AI Client</h3>
+      A native Rust TUI for ChatGPT conversations, with Codex app-server integration, context management, permissions, and session workflows.
       <br/><br/>
-      React · TypeScript · three.js · GLSL
+      Rust · Ratatui · SQLite · Codex app-server
       <br/><br/>
-      <a href="https://github.com/Abdellah-mouida/zx">View project</a>
+      <a href="https://github.com/Abdellah-mouida/Chaty">View repository</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>🌌 ZEROOX · 3D Portfolio</h3>
+      A cinematic, interactive portfolio built around custom shaders, a glass-inspired visual system, and motion-led storytelling.
+      <br/><br/>
+      React · TypeScript · three.js · GLSL · GSAP
+      <br/><br/>
+      <a href="https://github.com/Abdellah-mouida/zx">View repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✉️ ValidMail · Email Validation</h3>
+      A high-performance Rust CLI for staged email validation, async DNS/MX checks, cautious SMTP probing, and bulk processing.
+      <br/><br/>
+      Rust · Tokio · DNS · SMTP / TLS
+      <br/><br/>
+      <a href="https://github.com/Abdellah-mouida/Validmainl">View repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 NewPipe · Android</h3>
+      An Android fork focused on a refined interface, navigation, and release automation.
+      <br/><br/>
+      Java · Android · Gradle
+      <br/><br/>
+      <a href="https://github.com/Abdellah-mouida/NewPipe">View repository</a>
+    </td>
+    <td width="50%" valign="top">
       <h3>🎧 XMusic · Terminal Audio</h3>
-      A lightweight terminal music player with a custom animated interface.
+      A Python desktop/terminal music player with a custom interface and a focused playback experience.
       <br/><br/>
       Python · miniaudio · Mutagen
       <br/><br/>
       <a href="https://github.com/Abdellah-mouida/XMusic">View repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📱 NewPipe · Android</h3>
-      A NewPipe fork focused on modern navigation, rounded UI, and smoother motion.
-      <br/><br/>
-      Java · Android
-      <br/><br/>
-      <a href="https://github.com/Abdellah-mouida/NewPipe">View repository</a>
     </td>
   </tr>
 </table>
@@ -91,7 +109,7 @@ I'm **Abdellah Mouida**, a developer who enjoys building thoughtful digital prod
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,nodejs,tailwind,prisma,postgres,threejs,vite,html,css,bash,linux,git,github,vercel&theme=dark&perline=7" alt="Technology icons"/>
+<img src="https://skillicons.dev/icons?i=ts,js,rust,python,java,kotlin,react,nextjs,nodejs,tailwind,prisma,postgres,threejs,vite,html,css,linux,git,github&theme=dark&perline=7" alt="Technology icons"/>
 
 </div>
 
@@ -110,10 +128,12 @@ I'm **Abdellah Mouida**, a developer who enjoys building thoughtful digital prod
 
 | Project | Focus |
 |:--|:--|
-| [**Ihya-iacsas**](https://github.com/Abdellah-mouida/Ihya-iacsas) | Bilingual community platform · Next.js |
-| [**zx**](https://github.com/Abdellah-mouida/zx) | Personal portfolio · 3D and motion |
-| [**XMusic**](https://github.com/Abdellah-mouida/XMusic) | Animated Python terminal music player |
-| [**NewPipe**](https://github.com/Abdellah-mouida/NewPipe) | Android fork · UI redesign |
+| [**Ihyaa**](https://github.com/Abdellah-mouida/Ihya-iacsas) | Bilingual community platform · Next.js · PostgreSQL |
+| [**Chaty**](https://github.com/Abdellah-mouida/Chaty) | Native Rust terminal AI client · Codex app-server |
+| [**ZEROOX**](https://github.com/Abdellah-mouida/zx) | Interactive 3D portfolio · shaders · motion |
+| [**ValidMail**](https://github.com/Abdellah-mouida/Validmainl) | Async Rust email validation CLI |
+| [**NewPipe**](https://github.com/Abdellah-mouida/NewPipe) | Android fork · Java · UI and release work |
+| [**XMusic**](https://github.com/Abdellah-mouida/XMusic) | Python music player · custom interface |
 
 <p align="center">
   <a href="https://github.com/Abdellah-mouida?tab=repositories">
